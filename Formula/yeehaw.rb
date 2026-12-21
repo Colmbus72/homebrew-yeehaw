@@ -3,17 +3,17 @@
 class Yeehaw < Formula
   desc "Terminal ranch management for projects, servers, and Claude sessions"
   homepage "https://yeehaw.cool"
-  version "0.1.35"
+  version "0.1.36"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Colmbus72/yeehaw/releases/download/v#{version}/yeehaw-aarch64-apple-darwin.tar.xz"
-      sha256 "fc2e4cb442b1e1fc8b696269bdbda4889fbb8903b911aae89d14d35988206c67"
+      sha256 "34d9837ecc1da49291162bd9d67ba64cdaa98809a1707b0a6ddc58b86344a9b3"
     end
     on_intel do
       url "https://github.com/Colmbus72/yeehaw/releases/download/v#{version}/yeehaw-x86_64-apple-darwin.tar.xz"
-      sha256 "fa29aa795c40bc66e2c80e9229f2bd41f9b6cd26f203b0d9f9061a338b9f0c06"
+      sha256 "4cfa095a47af5589b35f238095994102d591ce533789b4d46d88e068ce1cca5e"
     end
   end
 
